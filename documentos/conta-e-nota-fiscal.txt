@@ -1,0 +1,7 @@
+Para recuperar a senha da conta, selecione Esqueci minha senha na tela de login.
+
+Os endereços salvos podem ser atualizados na seção Meus Endereços da conta.
+
+A nota fiscal fica disponível nos detalhes do pedido após a emissão.
+
+A atualização de um endereço salvo vale para compras futuras.

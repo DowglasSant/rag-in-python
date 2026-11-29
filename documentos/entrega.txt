@@ -1,0 +1,7 @@
+O frete pode ser simulado no carrinho informando o CEP do endereço de entrega.
+
+A previsão de entrega aparece na finalização da compra e considera o CEP informado.
+
+Após o envio, o código de rastreamento fica disponível nos detalhes do pedido.
+
+Se o rastreamento indicar entrega e o pacote não tiver chegado, entre em contato com o atendimento.

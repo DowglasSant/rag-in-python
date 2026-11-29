@@ -1,0 +1,7 @@
+A próxima data de cobrança aparece na seção Minhas Assinaturas da área do cliente.
+
+O endereço de entrega da assinatura pode ser alterado antes da preparação do próximo envio.
+
+A área do cliente mostra quais assinaturas estão ativas e quais foram canceladas.
+
+Após solicitar o cancelamento, consulte na área do cliente a data de encerramento da assinatura.

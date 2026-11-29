@@ -1,0 +1,7 @@
+O histórico de compras fica em Minha Conta, na seção Meus Pedidos.
+
+Cada pedido tem um número que pode ser informado ao atendimento para localizar a compra.
+
+O cancelamento de um pedido antes do envio pode ser solicitado na página do pedido.
+
+O status do pedido pode ser consultado mesmo quando o e-mail de confirmação não chegar.

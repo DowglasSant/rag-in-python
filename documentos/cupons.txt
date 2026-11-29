@@ -1,0 +1,7 @@
+O cupom de desconto é digitado no carrinho antes de finalizar a compra.
+
+O desconto aplicado aparece no resumo do pedido.
+
+Cada cupom tem condições próprias, como validade, valor mínimo e produtos participantes.
+
+Se o cupom for recusado, confira as condições da promoção e o código digitado.

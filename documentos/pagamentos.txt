@@ -1,0 +1,7 @@
+Na opção PIX, o código para pagamento aparece na tela de confirmação do pedido.
+
+No boleto bancário, a data de vencimento aparece no próprio boleto.
+
+As opções de parcelamento no cartão aparecem antes da confirmação da compra.
+
+O status de pagamento pode ser consultado nos detalhes do pedido.

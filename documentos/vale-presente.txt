@@ -1,0 +1,7 @@
+O vale-presente digital é enviado ao e-mail indicado na compra após a confirmação do pagamento.
+
+Para usar o vale-presente, informe o código no campo correspondente na tela de pagamento.
+
+O saldo e a validade podem ser consultados na seção Vales-presente da área do cliente.
+
+Se o valor do pedido superar o saldo do vale-presente, escolha outra forma de pagamento para completar a compra.
